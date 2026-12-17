@@ -1,0 +1,34 @@
+# Output files
+output/
+temp/
+
+# Input files (user data) — keep folder, ignore the actual .txt inside
+txt_input/*
+!txt_input/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Test cache
+.pytest_cache/
